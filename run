@@ -1,0 +1,9 @@
+terminal : 1
+    cd backend
+    python -m uvicorn main:app --reload --port 8000
+
+terminal : 2
+    cd frontend
+    npm install
+    npm start
+    npm run dev
